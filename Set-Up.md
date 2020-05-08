@@ -1,9 +1,9 @@
 The engine is setup to compile as a DLL. The basic idea is that the game runs as an application and loads the engine as DLL and uses its functionality. 
 
-There are two ways you could use ToyRenderer in your application. Either download the engine from the release [insert link] and link your project dynamically to the dll or pull the engine repo and integrate your project and the engine in the same solution. 
+There are two ways you could use ToyRenderer in your application. Either download the engine from the release [insert link] and link your project dynamically/implicitly to the dll or pull the engine repo and integrate your project and the engine in the same solution.  
 
 ## Engine and Game in One Solution
-The advantage to this is that you have the engine source code available. You can make changes, compile the engine and run the game with those changes. It is a bit more work to set up though. To ease this a bit, once you pull the repo you will see that I have set up a build system with premake. Running the GenerateProjectFiles.bat will generate the visual studio files for you, with a SandBox application with a default scene with an example of mesh loading, audio, camera movement and a procedural sky box.
+The advantage to this is that you have the engine source code available. You can make changes, compile the engine and run the game with those changes. To ease this a the amount of work you would need to do for set up, I have set up a build system with premake. Running the GenerateProjectFiles.bat will generate the visual studio files for you, with a SandBox application with a default scene with an example of mesh loading, audio, camera movement and a procedural sky box.
 
 Of course you might want to change the name of the project from SandBox to something else. To do that simply open the premake5.lua file and edit where you see SandBox to your desired project name. Also go to example folder and rename the sandbox folder there to the same name. Generate the project files again, and you will have a starting point for your project with all the stuff setup. 
 
@@ -24,7 +24,7 @@ If you get a dll missing error, it is probably because the first time building, 
 ## Use the Engine DLL in Release
 The above has the disadvantage that you have the whole engine code in your solution. Although some might like building the engine themselves and be able to edit the source, others might just want to grab the dll and put it an another solution. 
 
-To do that you need to do two things. You need to make sure the dll, and resource folder is placed right next to your executable and that you put the engine include folder as additional include path in your project and link with the ToyRenderer.dll.
+To do that you need to do two things. You need to make sure the dll, and resource folder is placed right next to your executable and that you put the engine include folder as additional include path in your project and implicitly link with the ToyRenderer.lib file.
 
 You need the dll next to the executable for the engine to be loaded as the game starts. The resource folder contains all the resources the engine needs such as textures, meshes, shaders etc. This also needs to be places next to the executable. 
 
