@@ -21,3 +21,11 @@ Step by step for the method above:
 
 If you get a dll missing error, it is probably because the first time building, it tried to copy the dll as it was still not there. Build again, the second time the dll should be there. To make sure it is actually running the post build event, a change needs to be done to the code to trigger that, add a space somewhere in a cpp file. 
 
+## Use the Engine DLL in Release
+The above has the disadvantage that you have the whole engine code in your solution. Although some might like building the engine themselves and be able to edit the source, others might just want to grab the dll and put it an another solution. 
+
+To do that you need to do two things. You need to make sure the dll, and resource folder is placed right next to your executable and that you put the engine include folder as additional include path in your project and link with the ToyRenderer.dll.
+
+You need the dll next to the executable for the engine to be loaded as the game starts. The resource folder contains all the resources the engine needs such as textures, meshes, shaders etc. This also needs to be places next to the executable. 
+
+I would suggest to use post build event to always copy over these files, wherever you build your project.  
