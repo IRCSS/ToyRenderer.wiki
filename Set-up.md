@@ -1,0 +1,1 @@
+The engine is setup to compile as a DLL. The basic idea is that the game runs as an application and loads the engine as DLL and uses its functionality. 
