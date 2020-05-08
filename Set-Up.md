@@ -8,3 +8,13 @@ The advantage to this is that you have the engine source code available. You can
 Simply open the premake5.lua file and edit where you see SandBox to your desired project name, generate the project files again, and you will have a starting point for your project with all the stuff setup. 
 
 If you look at the lua file you will see some of the stuff that the generatefile does, such as setting up the correct defines for platforms, setting up the additional library directory, linking against the third party applications and adding post build commands for copying over the engine dlls, the resources to your executable every time you compile the engine.   
+
+
+Step by step for the method above: 
+1. Pull the repository on your machine. You can also donwload as Zip or fork. 
+2. Open Premake5.Lua file, find and replace where ever you see SandBox with your desired project name. 
+3. Run GenerateProjectFiles.bat
+4. Open the project in Visual Studio 2017 (technically you can open the bat file and generate files for a different IDE or environment however I havent tested this)
+5. Build the solution. 
+6. If you run the executable, either from the IDE or by running the exe file in ./ToyRenderer-binaries, you should see a scene with camera, skybox, sound and a cube below the grid. 
+
