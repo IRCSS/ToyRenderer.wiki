@@ -19,7 +19,7 @@ I would suggest to use post build event to always copy over the resources folder
 I have created a bat file that automates all the above with premake. The release package contains Premake5 and a lua file that creates a project for Visual Studio 2017. All you need to do, is click on GenerateProjectFiles.bat, it asks for a name for the project, give it any name you want (try to avoid spaces for many reasons) and press enter.
 The build script generates Visual Studio files for you, open the solution folder, build and if everything works, after running the executable created by the build (either from the binaries folder in the solution directory or by running it in visual studio) you should see a standard starter scene.
 
-The starter scene is running in the SandBoxApp.cpp file which should be the only file in your project at this point. You can have a look at this file to have a look of an example of an Entry Point [Insert Link].
+The starter scene is running in the SandBoxApp.cpp file which should be the only file in your project at this point. You can have a look at this file to have a look of an example of an [Entry point ](https://github.com/IRCSS/ToyRenderer/wiki/Entry-Point).
 
 If you wish to configure how the project is setup (change visual studio version or maybe have the engine included in the solution) have a look at the content of the .lua and the GenerateProjectFiles bat file. 
 
