@@ -28,6 +28,6 @@ To do that you need to do four things.
 1. You need to make sure the dll, and resource folder is placed right next to your executable 
 2. Add the engine header files include folder to your additional include directories 
 3. Implicitly link with the ToyRenderer.lib 
-4. Set up the defines for the project, such as the defines for platform, Debug/Release modes etc. 
+4. Set up the [defines](https://github.com/IRCSS/ToyRenderer/wiki/Engine-Defines) for the project, such as the defines for platform, Debug/Release modes etc. 
 
 I would suggest to use post build event to always copy over these files, wherever you build your project.  
