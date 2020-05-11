@@ -19,14 +19,14 @@ I would suggest to use post build event to always copy over the resources folder
 I have created a bat file that automates all the above with premake. The release package contains Premake5 and a lua file that creates a project for Visual Studio 2017. All you need to do, is click on GenerateProjectFiles.bat, it asks for a name for the project, give it any name you want (try to avoid spaces for many reasons) and press enter.
 The build script generates Visual Studio files for you, open the solution folder, build and if everything works, after running the executable created by the build (either from the binaries folder in the solution directory or by running it in visual studio) you should see a standard starter scene.
 
-The starter scene is running in the SandBoxApp.cpp file which should be the only file in your project at this point. You can have a look at this file to have a look of an example of an [Entry point ](https://github.com/IRCSS/ToyRenderer/wiki/Entry-Point).
+The starter scene is running in the SandBoxApp.cpp file which should be the only file in your project at this point. In this file there is an example of how an [Entry point ](https://github.com/IRCSS/ToyRenderer/wiki/Entry-Point) is defined.
 
-If you wish to configure how the project is setup (change visual studio version or maybe have the engine included in the solution) have a look at the content of the .lua and the GenerateProjectFiles bat file. 
+If you wish to configure how the project is setup (change visual studio version or maybe have the engine header files included in the solution) have a look at the content of the .lua and the GenerateProjectFiles bat file. 
 
 ## Engine and Game in One Solution
 You might want to have the source code available in your solution. Either as a reference to know what is going on, or because you want to  customize the engine. You can make changes, compile the engine and run the game with those changes. 
 
-Setting this up is a bit more work than the method above. For the method above you just need to click on a file and that is all. I have set up a build system with premake though, only the changing of the project name is not automated. Running the GenerateProjectFiles.bat will generate the visual studio files for you, with a SandBox application with a default scene with an example of mesh loading, audio, camera movement and a procedural sky box.
+Setting this up is a bit more work than the method above. First you need to get the content of this repo on your computer.  For the next steps I have set up a build system with premake to automate the stuff, only the changing of the project name is not automated. Running the GenerateProjectFiles.bat will generate the visual studio files for you, with a SandBox application with a default scene with an example of mesh loading, audio, camera movement and a procedural sky box.
 
 Of course you might want to change the name of the project from SandBox to something else. To do that simply open the premake5.lua file and edit where you see SandBox to your desired project name. Also go to example folder and rename the sandbox folder there to the same name. Generate the project files again, and you will have a starting point for your project with all the stuff setup. 
 
