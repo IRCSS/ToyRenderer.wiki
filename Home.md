@@ -4,7 +4,7 @@ ToyRenderer is a simple/ small sandbox engine written in C++. I use it as a star
 
 For setting up a project with ToyRenderer engine, have a look at [Set Up page](https://github.com/IRCSS/ToyRenderer/wiki/Set-up).
 
-After you have your solution files setup, have a look at [Creating the Game Application](https://github.com/IRCSS/ToyRenderer/wiki/Creating-the-Game-Application) to setup your game to run withing the engine. 
+After you have your solution files setup, have a look at [Creating the Game Application](https://github.com/IRCSS/ToyRenderer/wiki/Creating-the-Game-Application) to setup your game to run within the engine. 
 
 ---
 
