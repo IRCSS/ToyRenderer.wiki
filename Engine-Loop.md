@@ -8,3 +8,5 @@ After the Start, the main game loop starts. In the main loop, in order the Updat
 
 Here is a summary of the above in a diagram: 
 ![enter image description here](https://i.imgur.com/FlhlExr.jpg)
+
+The order of what is rendered when, essentially the Render Loop is controlled by the [Camera](https://github.com/IRCSS/ToyRenderer/wiki/Camera) class. Scene Camera is an Component  attached to a gameobject, it is treated as an ordinary Component as far as the Engine Loop is concerned. However within the OnRender code of the camera a certain order is enforced for rendering. For more information have a look at the documentation for the camera class. 
