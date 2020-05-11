@@ -1,7 +1,7 @@
 
 The engine is setup to compile as a DLL. The basic idea is that the game runs as an application and loads the engine as DLL and uses its functionality. 
 
-Setting up a project in C++ can be a pain. To mitigate that I wrote some build scripts with premake, so that with a click you could have your visual studio files, ready to compile with a starter scene that is immediately playable.
+Setting up a project in C++ can be a pain. To mitigate that I wrote some build scripts with premake, so that with a click you could have your visual studio files, ready to compile with a [Starter Scene](https://github.com/IRCSS/ToyRenderer/wiki/Starter-Scene) that is immediately playable.
 
 There are two ways you could use ToyRenderer in your application. Either download the engine from the [release ](https://github.com/IRCSS/ToyRenderer/releases) and link your project dynamically/implicitly to the dll or pull the engine repo and integrate your project and the engine in the same solution.  Of course I have bat files that automate both.
 
