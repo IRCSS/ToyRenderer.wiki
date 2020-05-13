@@ -3,10 +3,10 @@ The InputMaster class is a manager type class responsible for helping with getti
 
 The main way of interaction with the InputMaster is through inquiring a specific key through one of the main 3 calls, GetKeyDown, GetKeyUp and GetKey. An example would be: 
 
-			float x = 0.0f;
+	float x = 0.0f;
 
-			if (ToyRenderer::InputMaster::GetKey(ToyRenderer::KeyName::D)) x -= movementSpeed;
-			if (ToyRenderer::InputMaster::GetKey(ToyRenderer::KeyName::A)) x += movementSpeed;
+	if (ToyRenderer::InputMaster::GetKey(ToyRenderer::KeyName::D)) x -= movementSpeed;
+	if (ToyRenderer::InputMaster::GetKey(ToyRenderer::KeyName::A)) x += movementSpeed;
 
 In the above example the value of x can be used to animate left, right movement. 
 
